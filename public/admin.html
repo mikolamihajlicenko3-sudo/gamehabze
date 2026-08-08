@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Админ-панель — Game Vault</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <a href="index.html" class="logo"><span class="dot"></span> GAME VAULT</a>
+  <nav><a href="index.html">← Каталог</a> <a href="#" id="logoutLink" style="display:none;">Выйти</a></nav>
+</header>
+
+<div id="loginView" class="login-box">
+  <h2>Вход в админку</h2>
+  <div class="field">
+    <label>Пароль</label>
+    <input type="password" id="password" placeholder="••••••••">
+  </div>
+  <button class="btn btn-primary btn-block" id="loginBtn">Войти</button>
+  <p id="loginError" style="color:#e08585;font-size:13px;margin-top:10px;"></p>
+</div>
+
+<div id="adminView" class="admin-wrap" style="display:none;">
+  <h2 style="font-family:'Space Grotesk',sans-serif;">Добавить игру</h2>
+  <form id="gameForm">
+    <input type="hidden" id="gameId">
+    <div class="form-grid">
+      <div class="field"><label>Название</label><input id="title" required></div>
+      <div class="field"><label>Версия</label><input id="version" placeholder="1.0"></div>
+      <div class="field"><label>Жанры (через запятую)</label><input id="genres" placeholder="Аркада, Платформер"></div>
+      <div class="field"><label>Платформа</label><input id="platform" placeholder="Windows"></div>
+      <div class="field"><label>Размер</label><input id="size" placeholder="500 MB"></div>
+      <div class="field"><label>Обложка (URL картинки)</label><input id="cover" placeholder="https://..."></div>
+      <div class="field"><label>Прямая ссылка на файл</label><input id="directLink" placeholder="https://drive.google.com/..."></div>
+      <div class="field"><label>Magnet-ссылка</label><input id="magnetLink" placeholder="magnet:?xt=..."></div>
+    </div>
+    <div class="field"><label>Описание</label><textarea id="description"></textarea></div>
+    <button type="submit" class="btn btn-primary" id="saveBtn">Сохранить игру</button>
+    <button type="button" class="btn btn-outline" id="cancelEdit" style="display:none;">Отменить редактирование</button>
+  </form>
+
+  <h2 style="font-family:'Space Grotesk',sans-serif;margin-top:40px;">Игры в каталоге</h2>
+  <div id="list"></div>
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

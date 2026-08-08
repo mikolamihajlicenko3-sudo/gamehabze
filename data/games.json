@@ -1,0 +1,28 @@
+[
+  {
+    "id": "sample1",
+    "title": "Void Runner",
+    "description": "Аркадный платформер про побег из разрушающейся станции. Собственная разработка — первый релиз.",
+    "cover": "",
+    "genres": ["Аркада", "Платформер"],
+    "version": "1.2.0",
+    "size": "480 MB",
+    "platform": "Windows",
+    "directLink": "https://drive.google.com/example-direct-link-1",
+    "magnetLink": "",
+    "createdAt": "2026-06-01T10:00:00.000Z"
+  },
+  {
+    "id": "sample2",
+    "title": "Ashen Keep",
+    "description": "Пиксельная rogue-like стратегия про оборону крепости.",
+    "cover": "",
+    "genres": ["Стратегия", "Rogue-like"],
+    "version": "0.9.4 (beta)",
+    "size": "1.1 GB",
+    "platform": "Windows / Linux",
+    "directLink": "",
+    "magnetLink": "magnet:?xt=urn:btih:examplehash&dn=Ashen+Keep",
+    "createdAt": "2026-07-10T10:00:00.000Z"
+  }
+]
